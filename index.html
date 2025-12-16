@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SMock - Mock Interview Platform">
+  <meta name="theme-color" content="#2563eb">
+  <title>SMock - Mock Interview Platform</title>
+  <link rel="stylesheet" href="/src/styles/globals.css">
+  <link rel="manifest" href="/manifest.json">
+</head>
+<body>
+  <div id="app" role="main" aria-label="SMock Application">
+    <!-- Loading indicator -->
+    <div id="loading" class="loading" aria-hidden="true">
+      <div class="loading-spinner" aria-label="Loading application"></div>
+    </div>
+    
+    <!-- Main navigation -->
+    <nav id="main-nav" class="nav-hidden" role="navigation" aria-label="Main navigation">
+      <div class="nav-container">
+        <div class="nav-brand">
+          <h1>SMock</h1>
+        </div>
+        <div class="nav-menu">
+          <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+          <ul class="nav-links">
+            <li><a href="#dashboard" data-route="dashboard">Dashboard</a></li>
+            <li><a href="#interviews" data-route="interviews">Interviews</a></li>
+            <li><a href="#profile" data-route="profile">Profile</a></li>
+            <li><button id="logout-btn" class="nav-logout">Logout</button></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Main content area -->
+    <main id="main-content" class="main-content">
+      <!-- Dynamic content will be inserted here -->
+    </main>
+
+    <!-- Toast notifications -->
+    <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true">
+      <!-- Toast notifications will appear here -->
+    </div>
+
+    <!-- Modal container -->
+    <div id="modal-container" class="modal-container" aria-hidden="true">
+      <!-- Modals will be rendered here -->
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
